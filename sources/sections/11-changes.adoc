@@ -8,7 +8,7 @@ applied incrementally towards a _BasicDocument_ in a defined manner.
 
 
 .Basic Document model: Changes
-image::basicdoc-models/images/Changes.png[]
+image::basicdoc-models/images/Changes.svg[]
 
 The change models are distinct from in-document change markup
 (<<amend>>): a change set carries operational changes to be applied
@@ -209,7 +209,7 @@ the _Change_ model indicates the _TableBlock_ that the action applies
 to.
 
 .Basic Document model: Table changes
-image::basicdoc-models/images/TableChanges.png[]
+image::basicdoc-models/images/TableChanges.svg[]
 
 Row and column ordinals index the *grid* of the table, not the
 sequence of cells in a row: a cell that spans multiple slots through

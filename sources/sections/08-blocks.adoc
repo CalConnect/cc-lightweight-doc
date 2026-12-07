@@ -23,7 +23,7 @@ Pre-formatted blocks (<<basicliteral>>),
 Examples (<<basicexample>>)
 
 .Basic Document model: Block
-image::basicdoc-models/images/Blocks.png[]
+image::basicdoc-models/images/Blocks.svg[]
 
 
 [[basicpara]]
@@ -40,7 +40,7 @@ Paragraphs have the following subclass:
 * _Paragraph With Footnote_, which can also contain footnotes (<<footnote>>). While most paragraphs in a document can contain footnotes, the distinction is necessary, as footnotes are not appropriate for all instances of paragraph content in a document (e.g. sourcecode annotations) (<<basicsourcecode>>).
 
 .Basic Document model: Paragraph
-image::basicdoc-models/images/Paragraphs.png[]
+image::basicdoc-models/images/Paragraphs.svg[]
 
 [[basicmultipara]]
 === Multi-paragraph blocks
@@ -51,7 +51,7 @@ The following classes of block are modelled as containers of zero or more
 blocks; the paragraphs of their name are the typical case.
 
 .Basic Document model: Multi-paragraph Block
-image::basicdoc-models/images/MultiParagraphs.png[]
+image::basicdoc-models/images/MultiParagraphs.svg[]
 
 
 ==== Blockquote
@@ -88,7 +88,7 @@ NOTE: If the `appliesTo` identifier of a Review block is absent, the comment app
 Tables are modelled following the same principles as HTML tables.
 
 .Basic Document model: Table
-image::basicdoc-models/images/Tables.png[]
+image::basicdoc-models/images/Tables.svg[]
 
 
 They contain the following elements:
@@ -144,7 +144,7 @@ Three subclasses of List are modelled.
 * _Definition lists_ override the definition of the List Item to be a pair of `item` (zero or more text elements: <<textelements>>) and `definition` (zero or more paragraphs with footnotes: <<basicpara>>).
 
 .Basic Document model: List
-image::basicdoc-models/images/Lists.png[]
+image::basicdoc-models/images/Lists.svg[]
 
 
 [[supporting-blocks]]
@@ -155,7 +155,7 @@ image::basicdoc-models/images/Lists.png[]
 Functionally, figures, sourcecode, formulas, pre-formatted blocks and examples all play a similar role, as providing illustrative content that is ancillary to the main content. However each class has its own particular structure.
 
 .Basic Document model: Figure, Sourcecode, Formula, Example
-image::basicdoc-models/images/AncillaryBlocks.png[]
+image::basicdoc-models/images/AncillaryBlocks.svg[]
 
 
 [[basicfigure]]
@@ -275,4 +275,4 @@ carries zero or more blocks (`newContentBlocks`), zero or more sections
 a block (see <<conformance>>), so whole documents compose as child content.
 
 .Basic Document model: Multi-paragraph and Amend Blocks
-image::basicdoc-models/images/MultiParagraphs.png[]
+image::basicdoc-models/images/MultiParagraphs.svg[]

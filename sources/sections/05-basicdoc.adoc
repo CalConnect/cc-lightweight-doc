@@ -12,4 +12,4 @@ The _BasicDocument_ model treats all documents as collections of _sections_ (<<b
 
 
 .Basic Document model: Document
-image::basicdoc-models/images/BasicDocument.png[]
+image::basicdoc-models/images/BasicDocument.svg[]

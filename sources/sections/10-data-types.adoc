@@ -25,7 +25,7 @@ The following basic types are used in the definition of the _BasicDocument_ mode
 * Formatted Strings, specifying a Localized String with a `format` attribute, in order to admit markup into Strings (whether XML-based or not).
 
 .Basic Document model: Data Types
-image::basicdoc-models/images/DataTypes.png[]
+image::basicdoc-models/images/DataTypes.svg[]
 
 
 [[contributionelementmetadata]]
@@ -45,5 +45,5 @@ protocols, or verification procedures: integrity values carry
 evidence whose semantics are defined by the referenced standards.
 
 .Basic Document model: Contribution Element Metadata
-image::basicdoc-models/images/ContribMetadata.png[]
+image::basicdoc-models/images/ContribMetadata.svg[]
 

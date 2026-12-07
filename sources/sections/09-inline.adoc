@@ -64,7 +64,7 @@ STEM elements.
 
 
 .Basic Document model: Text Elements
-image::basicdoc-models/images/TextElements.png[]
+image::basicdoc-models/images/TextElements.svg[]
 
 === Empty Elements
 
@@ -78,7 +78,7 @@ The following elements are subclasses of Basic Element that contain no text, and
 ** Contains optional attribute `to`, a reference to an ID element (<<crossreferences>>), to indicate that the index range covers a range of locations; the attribute should reference a bookmark.
 
 .Basic Document model: Empty Elements
-image::basicdoc-models/images/EmptyElements.png[]
+image::basicdoc-models/images/EmptyElements.svg[]
 
 
 [[image]]
@@ -114,7 +114,7 @@ Media files are of three subtypes, each of which has its own element name:
 `width`:: optional attribute, which can be an integer or "auto"
 
 .Basic Document model: ID Elements
-image::basicdoc-models/images/IdElements.png[]
+image::basicdoc-models/images/IdElements.svg[]
 
 
 [[crossreferences]]
@@ -139,7 +139,7 @@ The Reference to ID Element class in turn has the following subclasses modelled:
 * Reference To ID With Paragraph Element, which associates both `text` and `content` to the cross-reference; the `content` is a sequence of one or more paragraphs (<<basicpara>>).
 
 .Basic Document model: Reference Elements
-image::basicdoc-models/images/ReferenceElements.png[]
+image::basicdoc-models/images/ReferenceElements.svg[]
 
 
 ==== Reference to Variable

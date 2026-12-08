@@ -22,7 +22,7 @@
 :stem:
 :xrefstyle: short
 :docfile: cc-36010.adoc
-:mn-document-class: csd
+:mn-document-class: cc
 :mn-output-extensions: xml,html,pdf,rxl
 :local-cache-only:
 :data-uri-image:

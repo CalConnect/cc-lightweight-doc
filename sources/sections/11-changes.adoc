@@ -209,7 +209,7 @@ the _Change_ model indicates the _TableBlock_ that the action applies
 to.
 
 .Basic Document model: Table changes
-image::basicdoc-models/images/TableChanges.svg[]
+image::basicdoc-models/images/Tables.svg[]
 
 Row and column ordinals index the *grid* of the table, not the
 sequence of cells in a row: a cell that spans multiple slots through

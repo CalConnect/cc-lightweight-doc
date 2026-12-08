@@ -1,5 +1,6 @@
 source "https://rubygems.org"
 
-gem "metanorma"
-gem "metanorma-cli"
-gem "relaton-cli"
+gem "metanorma-cli", "~> 1.19"
+gem "metanorma", "~> 2.5"
+gem "metanorma-cc", "~> 2.9"
+gem "metanorma-iso", "~> 3.5"

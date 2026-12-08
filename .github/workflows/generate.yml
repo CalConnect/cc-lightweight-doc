@@ -16,8 +16,36 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  site:
-    uses: actions-mn/.github/.github/workflows/metanorma-generate.yml@v1
-    with:
-      submodules: true
-    secrets: inherit
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: metanorma/metanorma:latest
+    env:
+      BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: actions-mn/cache@v1
+
+      - name: Install bundle
+        run: bundle install --jobs 4
+
+      - uses: actions-mn/build-and-publish@main
+        with:
+          agree-to-terms: true
+          use-bundler: 'true'
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
